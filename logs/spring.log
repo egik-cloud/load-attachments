@@ -1,0 +1,15 @@
+2025-03-16 12:17:41.197  INFO 8772 --- [main] r.e.fixAttach3.FixAttach3Application     : Starting FixAttach3Application using Java 17 on npoos558 with PID 8772 (D:\NTPSource\fixAttach3\target\classes started by sorokin in D:\NTPSource\fixAttach3)
+2025-03-16 12:17:41.227  INFO 8772 --- [main] r.e.fixAttach3.FixAttach3Application     : No active profile set, falling back to 1 default profile: "default"
+2025-03-16 12:17:41.897  INFO 8772 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-16 12:17:41.990  INFO 8772 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 70 ms. Found 2 JPA repository interfaces.
+2025-03-16 12:17:43.457  INFO 8772 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-03-16 12:17:44.187  INFO 8772 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-03-16 12:17:44.337  INFO 8772 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-16 12:17:44.586  INFO 8772 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-03-16 12:17:46.229  INFO 8772 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2025-03-16 12:17:46.844  INFO 8772 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-16 12:17:46.855  INFO 8772 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-16 12:17:47.364  INFO 8772 --- [main] r.e.fixAttach3.FixAttach3Application     : Started FixAttach3Application in 6.552 seconds (JVM running for 7.931)
+2025-03-16 13:28:53.095  INFO 8772 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-03-16 13:28:53.108  INFO 8772 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-03-16 13:28:53.112  INFO 8772 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
